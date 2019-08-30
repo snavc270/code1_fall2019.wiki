@@ -1,1 +1,28 @@
 Post your week 1 homework here: 
+void setup() {
+  size(800, 800);
+  background(224, 255, 253);
+  stroke(10);
+  smooth();
+}
+
+void draw(){
+fill(140,197,182);
+ellipse(400,400,400,400);
+
+
+
+noFill();
+ellipse(400,500,50,50);
+
+fill(0,0,0);
+stroke(0,0,0);
+ellipse(325,350,20,20);
+
+noFill();
+triangle(400,380,380,420,420,420);
+
+fill(0,0,0);
+stroke(0,0,0);
+ellipse(475,350,20,20);
+}
