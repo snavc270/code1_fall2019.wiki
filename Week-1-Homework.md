@@ -20,7 +20,7 @@ Josef Teska: https://gist.github.com/joeteska/e18d4b140b59b3d0386cfd3471737266
 
 Jiyoon Moon: https://gist.github.com/jiyoonm/76f5f75f4d7ca73c8f24e19f2862b724
 
-Alex Helfgott: <script src="https://gist.github.com/helfa407/9663273d8e60d437e1099d4fcdf413f3.js"></script>
+Alex Helfgott: "https://gist.github.com/helfa407/9663273d8e60d437e1099d4fcdf413f3
 
 Yuen Hoang: https://gist.github.com/juzichas/3bc45ed1ba2af82f675a7b7c0c7358c6
 
