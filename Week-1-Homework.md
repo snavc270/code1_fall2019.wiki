@@ -24,6 +24,6 @@ Alex Helfgott: "https://gist.github.com/helfa407/9663273d8e60d437e1099d4fcdf413f
 
 Yuen Hoang: https://gist.github.com/juzichas/3bc45ed1ba2af82f675a7b7c0c7358c6
 
-Jing Dong: https://github.com/dongjing233/1-1/blob/master/README.md
+Jing Dong: https://github.com/dongjing233/1-1/blob/master/face
 
 Malath Kamaluldeen: https://github.com/malathk/sad-face/blob/master/index.html
