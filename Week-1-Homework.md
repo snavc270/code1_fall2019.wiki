@@ -37,4 +37,4 @@ Yujing: https://gist.github.com/yujingsss/a0871fb1cdf146e25e5b6cfeb6fdb919
 
 Kaylee Sheung: https://gist.github.com/Kaylee-Sheung/dab59bd294b2ad69af962f051f0c5d34
 
-Alexia Christou: https://gist.github.com/alexia-c/ecab5cdefb8b132c97fd23984ad1cf81#file-week1assignment_smartphone-pde
+Alexia Christou: https://gist.github.com/alexia-c/ecab5cdefb8b132c97fd23984ad1cf81
