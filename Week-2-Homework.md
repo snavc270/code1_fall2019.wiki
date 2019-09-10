@@ -8,6 +8,6 @@ Jing
 mousePressed: https://github.com/dongjing233/1-1/blob/master/mousePressedSketch
 drawing: https://github.com/dongjing233/1-1/blob/master/face2
 
-Yujing 
+Yujing: 
 mousePressed https://gist.github.com/yujingsss/537027e865bc280eb240969eef691efe
 drawing https://gist.github.com/yujingsss/690a87e4facb3f3151e7c5ee2c62ac9e
