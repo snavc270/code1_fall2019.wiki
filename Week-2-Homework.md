@@ -30,6 +30,7 @@ drawing: https://gist.github.com/aldorawang/5647867bb5daece069d0b46f8c7d9e0a
 
 Huaiyu Dong
 mousePressed: https://gist.github.com/joeyhuaiyudong/ac7de621947d16b046b958ea6162e621
+drawing: https://gist.github.com/joeyhuaiyudong/71b3f8ab0f6e29c7e3c68f4ef57930cd
 
 Jiyoon Moon
 mouse: https://gist.github.com/jiyoonm/17ba33e60174071651e9ed0e861d8e02
