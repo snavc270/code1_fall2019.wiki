@@ -39,3 +39,6 @@ drawing: https://gist.github.com/jiyoonm/098dc56a6f485128ca4e783719113551
 Alexia Christou
 mousePressed: https://gist.github.com/alexia-c/da7e174b7691790e5890c3d07975ad6a
 drawing: https://gist.github.com/alexia-c/e4f4478a7b8de711a08e9a1324abd25f
+
+Hilary Chan
+mousePressed: https://gist.github.com/Rok1006/cd9a0bc916dad3cb398c111f44e182ed
