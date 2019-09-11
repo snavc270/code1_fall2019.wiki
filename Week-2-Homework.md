@@ -25,5 +25,5 @@ mousePressed: [link](https://github.com/juzichas/coding/blob/master/new%20mousep
 drawing: [link](https://github.com/juzichas/coding/blob/master/sketchnew)
 
 Aldora Wang:
-Mousepressed: https://gist.github.com/aldorawang/e99ce44de3269b9ffafabcaabceeb3c8
+mousePressed: https://gist.github.com/aldorawang/e99ce44de3269b9ffafabcaabceeb3c8
 drawing: https://gist.github.com/aldorawang/5647867bb5daece069d0b46f8c7d9e0a
