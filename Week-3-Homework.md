@@ -11,3 +11,5 @@ https://gist.github.com/yujingsss/c3ce18ac51ca779e166ddf082458cfc7
 
 Yuen: https://github.com/juzichas/coding/blob/master/eyes
 https://github.com/juzichas/coding/blob/master/functionpract
+
+Cecil: https://gist.github.com/CecilBOEY123/a735efb0fb7b987ca24fd9e307d32361
