@@ -13,3 +13,6 @@ Yuen: https://github.com/juzichas/coding/blob/master/eyes
 https://github.com/juzichas/coding/blob/master/functionpract
 
 Cecil: https://gist.github.com/CecilBOEY123/a735efb0fb7b987ca24fd9e307d32361
+
+Huaiyu: https://gist.github.com/joeyhuaiyudong/4a612a3b9a8684ebd480002f01a27004
+https://gist.github.com/joeyhuaiyudong/9cad0546e156965ce57b5d99a43fc0b7
