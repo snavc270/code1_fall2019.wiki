@@ -8,3 +8,6 @@ Aldora: https://gist.github.com/aldorawang/e1c74f8372712f0e1c04fe26c6db815e
 
 Yujing: https://gist.github.com/yujingsss/30f9653c16fdb58e1a8b8411ceadd309
 https://gist.github.com/yujingsss/c3ce18ac51ca779e166ddf082458cfc7
+
+Yuen: https://github.com/juzichas/coding/blob/master/eyes
+https://github.com/juzichas/coding/blob/master/functionpract
