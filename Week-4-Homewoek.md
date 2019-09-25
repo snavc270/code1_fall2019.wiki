@@ -16,6 +16,8 @@ Aldora: https://gist.github.com/aldorawang/597cce5ae6b11b1c108fe9c5d0f6f45d
 
 Malath: https://gist.github.com/malathk/663b5ad974d4c33d8b848517b9ca1916
 
+Emma: https://github.com/Emmadayan/code1_fall2019/blob/master/emmaDayanWeek4Hw.pde
+
 Alexia: https://gist.github.com/alexia-c/e6b48c1b779cad1f58969936db20bbaa
 
 Huaiyu: https://gist.github.com/joeyhuaiyudong/e38c398068e051a1a6b0270ae4ce0042
