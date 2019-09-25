@@ -50,3 +50,5 @@ drawing: https://gist.github.com/Kaylee-Sheung/fb973feaacf5f4020fa89a0b40d75ac4
 
 Alex Helfgott
 https://gist.github.com/helfa407/b23b6d6fb858ef48c43dce9b656330cb
+
+Emma Dayan: https://github.com/Emmadayan/code1_fall2019/blob/master/emmaDayanWeek2Hw.pde
