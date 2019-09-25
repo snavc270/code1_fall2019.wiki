@@ -21,3 +21,5 @@ Alexia: https://gist.github.com/alexia-c/e6b48c1b779cad1f58969936db20bbaa
 Huaiyu: https://gist.github.com/joeyhuaiyudong/e38c398068e051a1a6b0270ae4ce0042
 
 Hilary: https://gist.github.com/Rok1006/c564bd1363874b124510c14dbc827878
+
+Kaylee: https://gist.github.com/Kaylee-Sheung/99b256e020d63a9a4382c4c24a496908
