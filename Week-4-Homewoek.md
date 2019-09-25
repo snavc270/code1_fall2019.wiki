@@ -13,3 +13,5 @@ Cecil(w/z Challenge): https://gist.github.com/CecilBOEY123/d05f2cdafeacf413a67a5
 Yuen: https://github.com/juzichas/coding/blob/master/hw
 
 Aldora: https://gist.github.com/aldorawang/597cce5ae6b11b1c108fe9c5d0f6f45d
+
+Malath: https://gist.github.com/malathk/663b5ad974d4c33d8b848517b9ca1916
