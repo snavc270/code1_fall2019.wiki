@@ -52,3 +52,6 @@ Alex Helfgott
 https://gist.github.com/helfa407/b23b6d6fb858ef48c43dce9b656330cb
 
 Emma Dayan: https://github.com/Emmadayan/code1_fall2019/blob/master/emmaDayanWeek2Hw.pde
+
+Malath Kamaluldeen
+https://gist.github.com/malathk/9cfd6550a27175352ad21779a88d4189
