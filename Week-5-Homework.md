@@ -14,3 +14,8 @@ https://gist.github.com/yujingsss/bb5d230baf8ba66fa27856d44d9037c2
 https://gist.github.com/yujingsss/431196af7d31f6d6dfd2eb329fda512b
 https://gist.github.com/yujingsss/42b92e5112e5d549ada63104b627a66b
 
+Aldora:
+10print: https://gist.github.com/aldorawang/e2b85393fc92eedb33b58dbafb75c600
+single: https://gist.github.com/aldorawang/47ae3e15fb2495c7939bc63006f7ecca
+nested: https://gist.github.com/aldorawang/10d00d30ad94fb53306a7da92da9469c
+
