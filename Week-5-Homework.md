@@ -25,3 +25,5 @@ Huaiyu Dong:
 10 print: https://gist.github.com/joeyhuaiyudong/16af63320b5d65d011e17d56fb6dd4b2
 Single: https://gist.github.com/joeyhuaiyudong/61d60a2fd41482114e8bff468e51072f
 Nested: https://gist.github.com/joeyhuaiyudong/61449a77ce2f10f4bb72736bd5210ad3
+
+Josef: [All in one](https://gist.github.com/joeteska/ca3a3ebd4e778a28259a5994d6ed8ba2)
