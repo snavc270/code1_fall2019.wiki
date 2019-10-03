@@ -40,3 +40,5 @@ nested loop: https://gist.github.com/malathk/4fe74e8f37f7ef8df92dc177ed907ae8
 Kaylee: [10print+Single Loop+Nested Loop+CheckBoard](https://gist.github.com/Kaylee-Sheung/f28280cd1908c7839dcf318bc7e06b0c)
 
 Emma: https://github.com/Emmadayan/code1_fall2019/tree/master/emmaDayanWeek5Hw
+
+Yuen : [10 Print](https://github.com/juzichas/coding/blob/master/10print) + [Nested Loop / Ellipse](https://github.com/juzichas/coding/blob/master/nestedloop)
