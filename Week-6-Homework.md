@@ -4,3 +4,6 @@ Yuen: [https://github.com/juzichas/coding/blob/master/hwArrays.pde](Strings) +[h
 
 Aldora: https://gist.github.com/aldorawang/e0d12cc01facc9ee77dc5a455304915b
 https://gist.github.com/aldorawang/fe328d7cf1d19e89c3613ab840ed6702
+
+Yujing: https://gist.github.com/yujingsss/8f127c985128390e262002ac64a68219
+https://gist.github.com/yujingsss/5a62201bcc364b0079d92103ef93d00a
