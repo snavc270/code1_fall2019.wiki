@@ -19,3 +19,5 @@ Kaylee Sheung: https://gist.github.com/Kaylee-Sheung/bcc156571d2f935c97e826c9bfe
 Malath: https://gist.github.com/malathk/9104cd16c6bcc90dd4b837a21d01a97f
 
 Jiyoon:https://gist.github.com/jiyoonm/39fb5b7047fa7a45d8cfd05bc43373e6
+
+emma: https://github.com/Emmadayan/code1_fall2019/tree/master/emmaDayanWeek6Hw/sketch_191016a
