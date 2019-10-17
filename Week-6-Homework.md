@@ -26,3 +26,6 @@ Josef: https://gist.github.com/joeteska/abbb4c5ee06166c787b11732fd7e2bcc
 
 Huaiyu Dong: https://gist.github.com/joeyhuaiyudong/156a4fe48c68cb574bc138ae44a44647
 https://gist.github.com/joeyhuaiyudong/8e82739c8e073b45a70ed66c9b30f1fc
+
+Jing Dong:https://github.com/dongjing233/1-1/blob/master/bouncingball1
+https://github.com/dongjing233/1-1/blob/master/stringarray
