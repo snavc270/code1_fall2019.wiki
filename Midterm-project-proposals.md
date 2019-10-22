@@ -1,4 +1,6 @@
 Please post a thoughtful midterm proposal including narrative and main character designs. 
 
 Emma: https://docs.google.com/document/d/14yB6fYqpbtTkqnZcou7sbjdyLZECaHNRFcTlaRrjkdo/edit?usp=sharing
+
+
 YUEN: [project proposal](https://docs.google.com/document/d/13B75_c7EueN028a9B9ldEJNs1CiM56CAHlSYZlB0oJY/edit?usp=sharing)
