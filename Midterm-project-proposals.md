@@ -12,3 +12,5 @@ Aldora: https://docs.google.com/document/d/1FfkvbHs61guKgLAxepx2VlRMfGFgobyXQkDd
 Huaiyu: https://docs.google.com/document/d/1Aw9Jm3JcyEMtxlf5GJU_re6FYCGG6a-ITVYX04fJniM/edit
 
 Josef: https://docs.google.com/document/d/11DvO2yYO1yOjBwBfMu19D7UP-mlFwTWN90ZMBm3CM1U/edit?usp=sharing
+
+Alexia: https://drive.google.com/file/d/1kNQGHHcJHorOS3V2Olymm5PXVits1CJh/view?usp=sharing
