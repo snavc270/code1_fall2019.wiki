@@ -4,3 +4,5 @@ Emma: https://docs.google.com/document/d/14yB6fYqpbtTkqnZcou7sbjdyLZECaHNRFcTlaR
 
 
 YUEN: [project proposal](https://docs.google.com/document/d/13B75_c7EueN028a9B9ldEJNs1CiM56CAHlSYZlB0oJY/edit?usp=sharing)
+
+Yujing: https://docs.google.com/document/d/1dww5SpLbuUKOzTxNe4l45oVh6Mn_HVqHz1qDjNMb45Q/edit?usp=sharing
