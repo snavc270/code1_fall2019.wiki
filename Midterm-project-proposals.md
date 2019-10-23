@@ -16,3 +16,5 @@ Josef: https://docs.google.com/document/d/11DvO2yYO1yOjBwBfMu19D7UP-mlFwTWN90ZMB
 Alexia: https://drive.google.com/file/d/1kNQGHHcJHorOS3V2Olymm5PXVits1CJh/view?usp=sharing
 
 Jing Dong:https://docs.google.com/document/d/1San589k1UHMWBejahkyHpnKWuATAjIMUROUKGhx96rY/edit?usp=sharing
+
+Ken: https://docs.google.com/document/d/1mPjfhE5FQ7zfYt68Lm4NynUxwKkcpbhwk5CQQl4hMPM/edit?usp=sharing
