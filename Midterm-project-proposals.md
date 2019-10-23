@@ -18,3 +18,5 @@ Alexia: https://drive.google.com/file/d/1kNQGHHcJHorOS3V2Olymm5PXVits1CJh/view?u
 Jing Dong:https://docs.google.com/document/d/1San589k1UHMWBejahkyHpnKWuATAjIMUROUKGhx96rY/edit?usp=sharing
 
 Ken: https://docs.google.com/document/d/1mPjfhE5FQ7zfYt68Lm4NynUxwKkcpbhwk5CQQl4hMPM/edit?usp=sharing
+
+Jiyoon:https://docs.google.com/document/d/1jxWuxODv8DSWdjwqUQE1ufXtTDjWSzZvGUKqrY7ecus/edit?usp=sharing
