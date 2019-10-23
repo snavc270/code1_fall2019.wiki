@@ -11,3 +11,5 @@ Jing: https://github.com/dongjing233/1-1/blob/master/ClassCloud
 Ken: https://gist.github.com/KKennn/fa3ea565bb161db0b416285ed5ef08b2
 
 Yuen: https://gist.github.com/juzichas/2983119a5263092dd790046e394cacd6
+
+Aldora: https://gist.github.com/aldorawang/d968b7e233ac826d88250e7de1501e7c
