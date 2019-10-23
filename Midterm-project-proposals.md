@@ -10,3 +10,5 @@ Yujing: https://docs.google.com/document/d/1dww5SpLbuUKOzTxNe4l45oVh6Mn_HVqHz1qD
 Aldora: https://docs.google.com/document/d/1FfkvbHs61guKgLAxepx2VlRMfGFgobyXQkDdSms2g4Y/edit?usp=sharing
 
 Huaiyu: https://docs.google.com/document/d/1Aw9Jm3JcyEMtxlf5GJU_re6FYCGG6a-ITVYX04fJniM/edit
+
+Josef: https://docs.google.com/document/d/11DvO2yYO1yOjBwBfMu19D7UP-mlFwTWN90ZMBm3CM1U/edit?usp=sharing
