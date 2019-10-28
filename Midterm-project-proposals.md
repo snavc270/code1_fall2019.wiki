@@ -21,6 +21,6 @@ Ken: https://docs.google.com/document/d/1mPjfhE5FQ7zfYt68Lm4NynUxwKkcpbhwk5CQQl4
 
 Jiyoon:https://docs.google.com/document/d/1jxWuxODv8DSWdjwqUQE1ufXtTDjWSzZvGUKqrY7ecus/edit?usp=sharing
 
-Cecil Boey: https://docs.google.com/document/d/1NfQAqqbb4v-4lJ4FTiX3BFvLc7Zrl-mFrvjcj-U-Tpo/edit
+Cecil Boey(Updated): https://drive.google.com/open?id=1cx9AgEKfwZhIjEEbnd7P3D5oTfd6llhVx3uTsgW3Bxs
 
 Hilary: [Link](https://drive.google.com/open?id=1mICn4s--m891e6dizicFh3_khsKND_yS79YNDeLDrr8)
