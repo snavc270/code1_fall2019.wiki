@@ -1,6 +1,6 @@
 Please post your OOP hw here! 
 
-Emma: OOP- https://github.com/Emmadayan/code1_fall2019/tree/master/emmaDayanWeek7-8Hw/classes
+Emma: OOP- https://:.com/Emmadayan/code1_fall2019/tree/master/emmaDayanWeek7-8Hw/classes
  
 Yujing: https://gist.github.com/yujingsss/32d2f2f79f03c35fd3e8426402016542
 
@@ -22,3 +22,5 @@ Kaylee: https://gist.github.com/Kaylee-Sheung/2f80aa6c311c1d1db36b2df149f11619
 Jiyoon:https://gist.github.com/jiyoonm/4cd409ed1f7eccf49e78132d29cbec30
 
 Huaiyu: https://gist.github.com/joeyhuaiyudong/d8d760c1157fd31e1acbfcecc9fbd77f
+
+Malath: https://gist.github.com/malathk/d7f22b45c3bb68d9480c40d2421a7ae4
