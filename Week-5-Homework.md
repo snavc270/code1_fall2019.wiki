@@ -44,4 +44,4 @@ Emma: https://github.com/Emmadayan/code1_fall2019/tree/master/emmaDayanWeek5Hw
 Yuen : [10 Print](https://github.com/juzichas/coding/blob/master/10print) + [Nested Loop / Ellipse](https://github.com/juzichas/coding/blob/master/nestedloop)
 
 
-Alex Helfgott;<script src="https://gist.github.com/helfa407/9a77db91bd59e0f934308121c604865b.js"></script>
+Alex Helfgott; pattern:<script src="https://gist.github.com/helfa407/82322ae98c9aab8ca041c812145b1374.js"></script>
