@@ -29,3 +29,6 @@ https://gist.github.com/joeyhuaiyudong/8e82739c8e073b45a70ed66c9b30f1fc
 
 Jing Dong:https://github.com/dongjing233/1-1/blob/master/bouncingball1
 https://github.com/dongjing233/1-1/blob/master/stringarray
+
+
+Alex Helfgott: https://github.com/helfa407/CODE-1/tree/master/week6hw
