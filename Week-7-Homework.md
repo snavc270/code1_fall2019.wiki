@@ -16,6 +16,9 @@ Aldora: https://gist.github.com/aldorawang/d968b7e233ac826d88250e7de1501e7c
 
 Hilary: [Link](https://gist.github.com/Rok1006/90e5989d6269764f098d04aa273cac62)
 
+
+
+
 Kaylee: https://gist.github.com/Kaylee-Sheung/2f80aa6c311c1d1db36b2df149f11619
 
 
@@ -24,3 +27,6 @@ Jiyoon:https://gist.github.com/jiyoonm/4cd409ed1f7eccf49e78132d29cbec30
 Huaiyu: https://gist.github.com/joeyhuaiyudong/d8d760c1157fd31e1acbfcecc9fbd77f
 
 Malath: https://gist.github.com/malathk/d7f22b45c3bb68d9480c40d2421a7ae4
+
+
+Alex:https://github.com/helfa407/CODE-1/tree/master/week7hw
